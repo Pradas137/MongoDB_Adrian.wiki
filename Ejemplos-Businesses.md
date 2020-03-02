@@ -5,6 +5,7 @@
   "poblacio": "Barcelona",
   "direccion": "AV.Castañas",
   "cord": [45.123,43,100],
+  "cp": "08940",
   "horari": [{dow: 1, inicio: "14:30", fin: "24:00"},
              {dow: 2, inicio: "14:30", fin: "24:00"},
              {dow: 3, inicio: "14:30", fin: "24:00"},
