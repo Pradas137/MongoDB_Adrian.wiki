@@ -1,4 +1,3 @@
-Welcome to the MongoDB_Adrian wiki!
 {
   "id": "1",
   "nom": "RestauranteDelux",
